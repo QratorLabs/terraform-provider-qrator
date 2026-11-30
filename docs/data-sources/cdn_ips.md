@@ -7,7 +7,7 @@ description: |-
 
 # qrator_cdn_ips (Data Source)
 
-Returns the list of IP addresses of CDN caching servers for a given CDN domain.
+Returns the IP networks of CDN caching servers for a given CDN domain.
 
 ## Example Usage
 
@@ -34,8 +34,8 @@ data "qrator_cdn_ips" "default" {
 
 ### Optional
 
-- `region` (String) CDN region to query. Allowed values: `"ru"`, `"global"`. Omit to use the default region.
+- `region` (String) CDN region to query. Allowed values: `"ru"`, `"global"`. Omit to use the default region (`"ru"`).
 
 ### Read-Only
 
-- `ips` (List of String) List of IP addresses of CDN caching servers.
+- `ips` (List of String) IP networks of CDN caching servers in CIDR notation (for example `192.0.2.18/32`), IPv4 and IPv6 combined.
